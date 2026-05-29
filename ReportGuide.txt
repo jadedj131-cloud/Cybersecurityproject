@@ -1,0 +1,29 @@
+
+REPORT SECTIONS
+
+1. Introduction
+Explain the purpose of the chatbot.
+
+2. GUI Design
+Explain the use of WinForms and controls.
+
+3. Keyword Recognition
+Describe how dictionaries are used.
+
+4. Random Responses
+Explain Random class implementation.
+
+5. Memory and Recall
+Explain how user information is stored.
+
+6. Sentiment Detection
+Describe emotional keyword detection.
+
+7. Error Handling
+Explain default responses for unknown input.
+
+8. Code Optimisation
+Explain OOP principles and reusable methods.
+
+9. Conclusion
+Summarise the chatbot features.
